@@ -31,7 +31,7 @@ Depois da exploração inicial no Excel (Unidade 2), a Unidade 3 leva a mesma in
 - Tipo de acidente.
 - As 30 causas com maior taxa de letalidade.
 - Fase do dia.
-- Condição meteorológica (coluna `condicao_metereo` — nome truncado na importação pelo SQLiteOnline).
+- Condição meteorológica (coluna `condicao_metereologica`; na importação pelo SQLiteOnline o nome pode vir cortado como `condicao_metereo`).
 - Tipo de pista.
 
 Todas com corte mínimo de 100 registros por categoria, pra taxa não ser distorcida por grupos pequenos.
