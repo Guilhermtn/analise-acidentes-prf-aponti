@@ -44,6 +44,9 @@ analise-acidentes-prf-aponti/
 ├── unidade_02/
 ├── unidade_03/
 ├── unidade_04/
+├── unidade_05/
+├── unidade_07/
+├── unidade_08/
 └── README.md
 ```
 
@@ -71,6 +74,44 @@ Notebook que parte da base bruta e: lê o CSV testando encoding, padroniza colun
 - `dados_tratados/base_modelavel_prf_2025.csv` — base para modelagem, com verificação automática de data leakage (exclui `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `total_vitimas`, `indice_gravidade`, `acidente_grave` e `classificacao_acidente`).
 
 Também gera o dicionário das variáveis criadas e o log de decisões de tratamento.
+
+### 📈 Unidade 05 — Análise exploratória e bivariada
+
+Relatório de EDA com indicadores globais, rankings, séries temporais e cruzamentos com `acidente_fatal`, além de uma apresentação com os KPIs. Principal achado: volume não indica gravidade. A colisão traseira é o tipo mais comum, com 4,31% de casos fatais; a colisão frontal e o atropelamento de pedestre chegam a cerca de 29,5%. O relatório foi feito em coautoria com Francisco Almeida Lucas De Farias Junior.
+
+### 🌳 Unidade 07 — Árvore de decisão explicável
+
+Notebook que audita a base modelável, treina e avalia uma árvore de profundidade 4 e transforma as folhas em regras com cobertura, confiança e lift. Quatro situações somam 7,4% dos acidentes e 36,7% dos acidentes fatais: colisões frontais em trecho rural, com ou sem contramão, e atropelamentos fora do pleno dia, em trecho rural ou urbano.
+
+### 📝 Unidade 08 — Storytelling
+
+Três mensagens analíticas, o esqueleto comentado do relatório gerencial e as duas regras de maior lift reescritas em linguagem simples.
+
+---
+
+## Decisões sobre as variáveis do modelo
+
+| Decisão | Registro |
+|---|---|
+| Removidas por vazamento de informação | `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `ilesos`, `ignorados`, `pessoas`, `total_vitimas`, `indice_gravidade`, `acidente_grave` e `classificacao_acidente` |
+| `causa_acidente` mantida com cautela | É um julgamento do agente, registrado após a apuração |
+| `municipio` e `br_formatada` fora do modelo | Categorias demais para uma árvore legível |
+| `tracado_via` simplificada | De 605 combinações de texto para curva, reta e outro |
+| Vírgula decimal em `km` | Convertida para ponto antes da leitura numérica, para não gerar nulos |
+
+A justificativa de cada variável está na Parte 1 do notebook da Unidade 07.
+
+## Como reproduzir a árvore
+
+1. Clonar o repositório, mantendo as pastas `unidade_04/` e `unidade_07/` lado a lado.
+2. Instalar as bibliotecas: `pip install pandas scikit-learn matplotlib jinja2 notebook`.
+3. Abrir `unidade_07/arvore_decisao_unidade07.ipynb` e executar todas as células em ordem.
+
+O resultado esperado no início é 72.529 acidentes, 5.210 fatais e taxa global de 7,18%.
+
+## Limitações
+
+As análises mostram associação, não causa. A base cobre só 2025 e só rodovias federais, sem informação de fluxo, velocidade ou iluminação.
 
 ---
 

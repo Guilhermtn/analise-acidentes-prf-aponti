@@ -1,0 +1,21 @@
+﻿variavel;decisao;justificativa
+acidente_fatal;Alvo (y);"É a resposta que o modelo tenta explicar; sai de X."
+uf;Manter;Localização ampla, com 27 categorias.
+dia_semana;Manter;Na EDA, sábado e domingo têm proporção fatal maior.
+faixa_horaria;Manter;Resume a hora em 8 blocos fáceis de ler.
+fase_dia;Manter;"Indica luz natural; forte associação com o alvo na EDA."
+tipo_acidente;Manter;Descreve a dinâmica do acidente, não o desfecho das pessoas.
+causa_acidente;Manter com cautela;É um julgamento do agente, registrado após a apuração.
+condicao_metereologica;Manter;Condição do ambiente no momento do acidente.
+tipo_pista;Manter;Característica da via.
+uso_solo;Manter;Separa trecho urbano (SIM) de rural (NÃO).
+tracado_simplificado;Manter (criada);Substitui tracado_via com 3 grupos: curva, reta e outro.
+tracado_via;Remover;"Tem 605 combinações de texto; trocada pela versão simplificada."
+municipio;Remover;"Tem 1.844 categorias; a árvore decoraria casos locais."
+br_formatada;Remover;"Tem 115 categorias; UF e tipo de pista já dão o contexto da via."
+mes;Remover;Na EDA a proporção fatal quase não varia (6,49% a 8,27%).
+trimestre;Remover;Redundante com o mês.
+dia_semana_num;Remover;Repete dia_semana em forma de número.
+fim_de_semana;Remover;Redundante com dia_semana.
+hora;Remover;Redundante com faixa_horaria.
+turno;Remover;Redundante com faixa_horaria.
