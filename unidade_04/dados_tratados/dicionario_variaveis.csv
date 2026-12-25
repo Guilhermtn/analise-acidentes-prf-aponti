@@ -1,0 +1,45 @@
+﻿variavel;descricao;tipo;origem;na_base_modelavel
+id;Identificador da ocorrência;número;original da PRF;não
+data_inversa;Data do acidente;texto;original da PRF;não
+dia_semana;Dia da semana;texto;original da PRF;sim
+horario;Horário do acidente;texto;original da PRF;não
+uf;Unidade da Federação;texto;original da PRF;sim
+br;Número da rodovia federal;número;original da PRF;não
+km;Quilômetro da rodovia;número;original da PRF;não
+municipio;Município da ocorrência;texto;original da PRF;sim
+causa_acidente;Causa principal, atribuída pelo agente após a apuração;texto;original da PRF;sim
+tipo_acidente;Tipo de acidente;texto;original da PRF;sim
+classificacao_acidente;"Gravidade registrada na ocorrência; revela o alvo";texto;original da PRF;não
+fase_dia;Fase do dia: amanhecer, pleno dia, anoitecer ou plena noite;texto;original da PRF;sim
+sentido_via;Sentido da via;texto;original da PRF;não
+condicao_metereologica;Condição do tempo (grafia oficial da PRF);texto;original da PRF;sim
+tipo_pista;Simples, dupla ou múltipla;texto;original da PRF;sim
+tracado_via;Características do traçado, separadas por ponto e vírgula;texto;original da PRF;sim
+uso_solo;"SIM = trecho urbano; NÃO = trecho rural";texto;original da PRF;sim
+pessoas;Total de pessoas envolvidas;número;original da PRF;não
+mortos;Número de mortos;número;original da PRF;não
+feridos_leves;Número de feridos leves;número;original da PRF;não
+feridos_graves;Número de feridos graves;número;original da PRF;não
+ilesos;Número de ilesos;número;original da PRF;não
+ignorados;Pessoas com estado não informado;número;original da PRF;não
+feridos;Feridos leves mais feridos graves;número;original da PRF;não
+veiculos;Número de veículos envolvidos;número;original da PRF;não
+latitude;Latitude;texto;original da PRF;não
+longitude;Longitude;texto;original da PRF;não
+regional;Superintendência da PRF;texto;original da PRF;não
+delegacia;Delegacia da PRF;texto;original da PRF;não
+uop;Unidade operacional da PRF;texto;original da PRF;não
+ano;Ano da ocorrência;número;criada na Unidade 4;não
+mes;Mês (1 a 12);número;criada na Unidade 4;sim
+trimestre;Trimestre (1 a 4);número;criada na Unidade 4;sim
+dia_semana_num;Dia da semana em número (0 = segunda-feira);número;criada na Unidade 4;sim
+fim_de_semana;1 = sábado ou domingo;número;criada na Unidade 4;sim
+hora;Hora cheia (0 a 23);número;criada na Unidade 4;sim
+turno;Madrugada (0-5h), manhã (6-11h), tarde (12-17h) ou noite (18-23h);texto;criada na Unidade 4;sim
+faixa_horaria;Blocos de 3 horas;texto;criada na Unidade 4;sim
+acidente_fatal;Variável-alvo: 1 quando mortos >= 1;número;criada na Unidade 4;sim
+total_vitimas;Mortos mais feridos leves e graves;número;criada na Unidade 4;não
+acidente_grave;1 quando há morto ou ferido grave;número;criada na Unidade 4;não
+indice_gravidade;3 x mortos + 2 x feridos graves + feridos leves;número;criada na Unidade 4;não
+br_formatada;Rodovia no formato BR-000;texto;criada na Unidade 4;sim
+chave_localidade;UF, município e BR reunidos;texto;criada na Unidade 4;não
