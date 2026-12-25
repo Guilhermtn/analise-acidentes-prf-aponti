@@ -45,8 +45,10 @@ analise-acidentes-prf-aponti/
 ├── unidade_03/
 ├── unidade_04/
 ├── unidade_05/
+├── unidade_06/
 ├── unidade_07/
 ├── unidade_08/
+├── unidade_09/
 └── README.md
 ```
 
@@ -79,6 +81,10 @@ Também gera o dicionário das variáveis criadas e o log de decisões de tratam
 
 Relatório de EDA com indicadores globais, rankings, séries temporais e cruzamentos com `acidente_fatal`, além de uma apresentação com os KPIs. Principal achado: volume não indica gravidade. A colisão traseira é o tipo mais comum, com 4,31% de casos fatais; a colisão frontal e o atropelamento de pedestre chegam a cerca de 29,5%. O relatório foi feito em coautoria com Francisco Almeida Lucas De Farias Junior.
 
+### 📊 Unidade 06 — Dashboard em Power BI
+
+Dashboard de 9 páginas sobre um modelo estrela, com a tabela fato de acidentes e sete dimensões. A documentação traz as medidas, as páginas e a conferência dos números com a base analítica. Ao abrir o arquivo, limpe os filtros de mês, zona e rodovia para ver os totais do país.
+
 ### 🌳 Unidade 07 — Árvore de decisão explicável
 
 Notebook que audita a base modelável, treina e avalia uma árvore de profundidade 4 e transforma as folhas em regras com cobertura, confiança e lift. Quatro situações somam 7,4% dos acidentes e 36,7% dos acidentes fatais: colisões frontais em trecho rural, com ou sem contramão, e atropelamentos fora do pleno dia, em trecho rural ou urbano.
@@ -86,6 +92,10 @@ Notebook que audita a base modelável, treina e avalia uma árvore de profundida
 ### 📝 Unidade 08 — Storytelling
 
 Três mensagens analíticas, o esqueleto comentado do relatório gerencial e as duas regras de maior lift reescritas em linguagem simples.
+
+### 🏁 Unidade 09 — Projeto prático CRISP-DM
+
+Fechamento do projeto: inventário dos artefatos, auditoria das bases, revisão das regras, relatório gerencial e apresentação final. **Para uma leitura rápida, comece pelo [`relatorio_gerencial.pdf`](unidade_09/relatorio_gerencial.pdf).**
 
 ---
 

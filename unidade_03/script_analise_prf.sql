@@ -100,14 +100,15 @@ GROUP BY fase_dia
 HAVING COUNT(*) >= 100
 ORDER BY perc_fatais DESC;
 
--- 13. Exibe indicadores por condição meteorológica (coluna ficou com o nome de condicao_metereo pois ao importar foi cortado)
+-- 13. Exibe indicadores por condição meteorológica
+-- (nome oficial da coluna na base da PRF; se a importação cortar o nome, ajustar para condicao_metereo)
 SELECT
-    condicao_metereo,
+    condicao_metereologica,
     COUNT(*) AS total_acidentes,
     SUM(acidente_fatal) AS acidentes_fatais,
     ROUND(100.0 * SUM(acidente_fatal) / COUNT(*), 2) AS perc_fatais
 FROM vw_acidentes_base
-GROUP BY condicao_metereo
+GROUP BY condicao_metereologica
 HAVING COUNT(*) >= 100
 ORDER BY perc_fatais DESC;
 
