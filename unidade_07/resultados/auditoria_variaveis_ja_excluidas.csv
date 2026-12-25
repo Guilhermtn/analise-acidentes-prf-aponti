@@ -1,0 +1,26 @@
+﻿variavel;decisao;justificativa
+mortos;Remover (vazamento);Define o próprio alvo.
+feridos;Remover (vazamento);Consequência do acidente, conhecida junto com o número de mortos.
+feridos_leves;Remover (vazamento);Consequência do acidente.
+feridos_graves;Remover (vazamento);Consequência do acidente.
+ilesos;Remover (vazamento);"Conta o desfecho dos envolvidos; com os feridos, permite deduzir os mortos."
+ignorados;Remover (vazamento);Conta o desfecho dos envolvidos.
+pessoas;Remover (vazamento);"Total de envolvidos; menos feridos, ilesos e ignorados, resulta nos mortos."
+total_vitimas;Remover (vazamento);Inclui os mortos no cálculo.
+indice_gravidade;Remover (vazamento);Inclui os mortos no cálculo.
+acidente_grave;Remover (vazamento);Vale 1 sempre que há morte.
+classificacao_acidente;Remover (vazamento);A categoria 'com vítimas fatais' equivale ao alvo.
+id;Remover;Identificador, sem significado analítico.
+data_inversa;Remover;Representada pelo dia da semana.
+horario;Remover;Representado pela faixa horária.
+ano;Remover;Constante: a base só tem 2025.
+br;Remover;"Número da rodovia; mesma razão de br_formatada."
+km;Remover;Localização específica demais para uma regra geral.
+latitude;Remover;Localização específica demais.
+longitude;Remover;Localização específica demais.
+chave_localidade;Remover;"Junta UF, município e BR; categorias demais."
+regional;Remover;Estrutura administrativa da PRF, próxima da UF.
+delegacia;Remover;Estrutura administrativa da PRF.
+uop;Remover;Estrutura administrativa da PRF.
+sentido_via;Remover;"Não entrou na base modelável da Unidade 4; pode ser testada depois."
+veiculos;Remover;"Não entrou na base modelável da Unidade 4; decisão conservadora."

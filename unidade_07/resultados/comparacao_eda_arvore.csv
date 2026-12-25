@@ -1,0 +1,10 @@
+﻿padrao;eda_modulo_5;arvore_modulo_7;situacao;leitura
+Colisão frontal e atropelamento de pedestre;29,46% e 29,51% de casos fatais, cerca de 4,1x a média;São as duas primeiras perguntas da árvore;Repete;"Padrão mais sólido do projeto; merece prioridade."
+Trecho rural;9,11% no rural contra 4,62% no urbano;Aparece nos ramos de frontal, de atropelamento e dos demais tipos;Repete;Nos dois tipos mais graves, a proporção fatal é maior no trecho rural.
+Noite e pouca luz natural;"Madrugada com 12,10%; plena noite com 10,18%";Separa os atropelamentos (R2 e R4) e os demais acidentes urbanos;Repete;A diferença mais forte aparece nos atropelamentos.
+Transitar na contramão;29,74% de casos fatais no geral;46,6% quando há colisão frontal em trecho rural (R1);Repete e detalha;Fora dessa combinação, cai para 15,9%.
+Atropelamento rural fora do pleno dia;A EDA não cruzou essas três variáveis;46,2% de casos fatais em 885 acidentes (R2);Novo;Grupo com cobertura de 1,22% e estável no teste.
+Pista simples;9,86% contra 4,88% na dupla;Só entra nos demais tipos em trecho rural, com lift 1,01;Repete com ressalva;"89,4% das colisões frontais ocorrem em pista simples; sem frontal e atropelamento, a taxa cai para 5,98%, ainda acima dos 3,42% da dupla."
+UF: Maranhão, Pará e Roraima;18,70%, 17,28% e 16,20%;Não aparece;Só na EDA;"No Maranhão, frontais e atropelamentos são 19,9% dos acidentes, contra 10,7% no país; isso pode explicar parte da diferença."
+Neblina;10,85% em 553 casos;Não aparece;Frágil;Grupo pequeno (0,8% da base), abaixo do mínimo de 1%.
+Traçado em reta ou não, na colisão frontal rural;Não analisado;Última divisão do ramo: 30,5% contra 27,4%;Frágil;"Diferença pequena, menor ainda no teste; por isso as folhas foram unidas."
