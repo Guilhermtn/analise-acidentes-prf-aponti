@@ -44,6 +44,9 @@ analise-acidentes-prf-aponti/
 ├── unidade_02/
 ├── unidade_03/
 ├── unidade_04/
+├── unidade_05/
+├── unidade_07/
+├── unidade_08/
 └── README.md
 ```
 
@@ -71,6 +74,18 @@ Notebook que parte da base bruta e: lê o CSV testando encoding, padroniza colun
 - `dados_tratados/base_modelavel_prf_2025.csv` — base para modelagem, com verificação automática de data leakage (exclui `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `total_vitimas`, `indice_gravidade`, `acidente_grave` e `classificacao_acidente`).
 
 Também gera o dicionário das variáveis criadas e o log de decisões de tratamento.
+
+### 📈 Unidade 05 — Análise exploratória e bivariada
+
+Relatório de EDA com indicadores globais, rankings, séries temporais e cruzamentos com `acidente_fatal`, além de uma apresentação com os KPIs. Principal achado: volume não indica gravidade. A colisão traseira é o tipo mais comum, com 4,31% de casos fatais; a colisão frontal e o atropelamento de pedestre chegam a cerca de 29,5%. O relatório foi feito em coautoria com Francisco Almeida Lucas De Farias Junior.
+
+### 🌳 Unidade 07 — Árvore de decisão explicável
+
+Notebook que audita a base modelável, treina e avalia uma árvore de profundidade 4 e transforma as folhas em regras com cobertura, confiança e lift. Quatro situações somam 7,4% dos acidentes e 36,7% dos acidentes fatais: colisões frontais em trecho rural, com ou sem contramão, e atropelamentos fora do pleno dia, em trecho rural ou urbano.
+
+### 📝 Unidade 08 — Storytelling
+
+Três mensagens analíticas, o esqueleto comentado do relatório gerencial e as duas regras de maior lift reescritas em linguagem simples.
 
 ---
 
