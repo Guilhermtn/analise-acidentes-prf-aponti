@@ -1,0 +1,4 @@
+﻿variaveis;auc;recall_fatais;precisao_fatais
+Base correta (10 explicativas);0,742;0,717;0,134
++ ilesos, ignorados e pessoas;0,768;0,704;0,156
++ classificacao_acidente;1,0;1,0;1,0

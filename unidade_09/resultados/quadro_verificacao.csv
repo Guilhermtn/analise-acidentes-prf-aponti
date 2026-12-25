@@ -1,0 +1,11 @@
+﻿verificacao;encontrado;esperado;situacao
+Linhas da base analítica;72529;72529;Aprovado
+Linhas da base modelável;72529;72529;Aprovado
+Ids repetidos na base analítica;0;0;Aprovado
+Acidentes fatais na base analítica;5210;5210;Aprovado
+Acidentes fatais na base modelável;5210;5210;Aprovado
+Violações da regra do alvo;0;0;Aprovado
+Diferenças entre as bases nas colunas em comum;0;0;Aprovado
+Variáveis com vazamento na base modelável;0;0;Aprovado
+Nulos na base modelável;0;0;Aprovado
+Nulos em km na base analítica;0;0;Aprovado
