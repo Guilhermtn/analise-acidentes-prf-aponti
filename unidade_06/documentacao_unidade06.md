@@ -47,6 +47,12 @@ Modelo estrela, com a tabela `fato_acidente` (uma linha por acidente) ligada a s
 
 Os dados do modelo coincidem com a base analítica da Unidade 4.
 
+## Como abrir
+
+Abrir `PRF_Acidentes2025_ModeloEstrela.pbix` no Power BI Desktop. Os dados já estão no arquivo.
+
+> **Importante:** o arquivo abre com três filtros selecionados: mês = Janeiro, zona = Rural e rodovia = BR-101. Nessa seleção aparecem 489 acidentes. Para ver os totais do país (72.529 acidentes e 7,18% fatais), limpe os três segmentadores.
+
 ## Como atualizar
 
 Ao abrir em outro computador, ajustar o parâmetro `CaminhoArquivo` para o local do CSV da PRF.

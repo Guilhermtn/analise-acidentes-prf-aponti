@@ -83,7 +83,7 @@ Relatório de EDA com indicadores globais, rankings, séries temporais e cruzame
 
 ### 📊 Unidade 06 — Dashboard em Power BI
 
-Dashboard de 9 páginas sobre um modelo estrela, com a tabela fato de acidentes e sete dimensões. A documentação traz as medidas, as páginas e a conferência dos números com a base analítica.
+Dashboard de 9 páginas sobre um modelo estrela, com a tabela fato de acidentes e sete dimensões. A documentação traz as medidas, as páginas e a conferência dos números com a base analítica. Ao abrir o arquivo, limpe os filtros de mês, zona e rodovia para ver os totais do país.
 
 ### 🌳 Unidade 07 — Árvore de decisão explicável
 
