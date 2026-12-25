@@ -89,6 +89,32 @@ Três mensagens analíticas, o esqueleto comentado do relatório gerencial e as 
 
 ---
 
+## Decisões sobre as variáveis do modelo
+
+| Decisão | Registro |
+|---|---|
+| Removidas por vazamento de informação | `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `ilesos`, `ignorados`, `pessoas`, `total_vitimas`, `indice_gravidade`, `acidente_grave` e `classificacao_acidente` |
+| `causa_acidente` mantida com cautela | É um julgamento do agente, registrado após a apuração |
+| `municipio` e `br_formatada` fora do modelo | Categorias demais para uma árvore legível |
+| `tracado_via` simplificada | De 605 combinações de texto para curva, reta e outro |
+| Vírgula decimal em `km` | Convertida para ponto antes da leitura numérica, para não gerar nulos |
+
+A justificativa de cada variável está na Parte 1 do notebook da Unidade 07.
+
+## Como reproduzir a árvore
+
+1. Clonar o repositório, mantendo as pastas `unidade_04/` e `unidade_07/` lado a lado.
+2. Instalar as bibliotecas: `pip install pandas scikit-learn matplotlib jinja2 notebook`.
+3. Abrir `unidade_07/arvore_decisao_unidade07.ipynb` e executar todas as células em ordem.
+
+O resultado esperado no início é 72.529 acidentes, 5.210 fatais e taxa global de 7,18%.
+
+## Limitações
+
+As análises mostram associação, não causa. A base cobre só 2025 e só rodovias federais, sem informação de fluxo, velocidade ou iluminação.
+
+---
+
 ## Repositório em evolução
 
 Este repositório acompanha o andamento da trilha da Aponti Academy: a cada módulo concluído, os arquivos e a documentação correspondente são adicionados aqui, mantendo um histórico do desenvolvimento do projeto.
