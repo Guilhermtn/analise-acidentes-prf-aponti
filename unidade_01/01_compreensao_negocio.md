@@ -86,18 +86,16 @@ mais perigosa ou apenas mais movimentada.
 
 ## 5. Hipóteses Iniciais
 
-<!-- Ajuste esta lista para refletir o que vocês discutiram em equipe antes
-de rodar as consultas SQL. O valor de registrar isso agora é justamente poder
-comparar, na etapa de avaliação, o que vocês esperavam com o que os dados
-mostraram. -->
+As hipóteses foram registradas antes das consultas e verificadas na etapa de
+avaliação, com os resultados das Unidades 5 e 7.
 
 | # | Hipótese | Confirmada pelos dados? |
 |---|---|---|
-| 1 | Acidentes em plena noite têm taxa de fatalidade maior que em pleno dia | a verificar |
-| 2 | Colisão frontal é o tipo de acidente com maior taxa de fatalidade | a verificar |
-| 3 | Pista simples concentra mais acidentes fatais que pista dupla | a verificar |
-| 4 | Causas ligadas a velocidade incompatível têm taxa de fatalidade acima da média | a verificar |
-| 5 | Condição meteorológica adversa (chuva/neblina) não muda muito a taxa de fatalidade, só reduz o volume de acidentes | a verificar |
+| 1 | Acidentes em plena noite têm taxa de fatalidade maior que em pleno dia | Sim. 10,18% em plena noite contra 5,07% em pleno dia |
+| 2 | Colisão frontal é o tipo de acidente com maior taxa de fatalidade | Em parte. Colisão frontal (29,46%) está empatada com atropelamento de pedestre (29,51%) |
+| 3 | Pista simples concentra mais acidentes fatais que pista dupla | Sim. 3.424 acidentes fatais na simples contra 1.501 na dupla |
+| 4 | Causas ligadas a velocidade incompatível têm taxa de fatalidade acima da média | Sim. 9,42% contra a média de 7,18% |
+| 5 | Condição meteorológica adversa (chuva/neblina) não muda muito a taxa de fatalidade, só reduz o volume de acidentes | Em parte. Na chuva a taxa é menor (6,24%), mas na neblina é maior (10,85%, em só 553 casos) |
 
 
 ## 6. Limitações
